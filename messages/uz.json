@@ -1,0 +1,479 @@
+{
+  "Auth": {
+    "login_title": "TIZIMGA KIRISH",
+    "login_subtitle": "",
+    "register_title": "RO'YXATDAN O'TISH",
+    "register_subtitle": "",
+    "phone": "EMAIL MANZIL YOKI TELEFON RAQAMI",
+    "phone_placeholder": "example@mail.com yoki +998...",
+    "password": "Parol",
+    "password_placeholder": "••••••••",
+    "full_name": "To'liq ism",
+    "full_name_placeholder": "Ismingiz va familiyangizni kiriting",
+    "forgot_password": "Parolni unutdingizmi?",
+    "confirm_password": "Parolni tasdiqlash",
+    "login_btn": "Kirish",
+    "register_btn": "Ro'yxatdan o'tish",
+    "have_account": "",
+    "no_account": "",
+    "loading": "Yuklanmoqda...",
+    "forgot_password_title": "Parolni tiklash",
+    "forgot_password_subtitle": "Parolni tiklash uchun ro'yxatdan o'tgan email manzilingiz yoki telefon raqamingizni kiriting",
+    "send_code_btn": "Kodni yuborish",
+    "remember_password": "Esingizga tushdimi?",
+    "back_to_login": "Kirishga qaytish",
+    "verification_title": "Akauntingizni tasdiqlang",
+    "verification_subtitle": "Emailingizga yoki telefoningizga 6 raqamli kod yubordik.",
+    "confirm_btn": "Tasdiqlash",
+    "code_not_received": "Kod kelmadimi?",
+    "resend_code": "Kodni qayta yuborish",
+    "new_password_title": "Yangi parol o'rnatish",
+    "new_password_subtitle": "Hisobingiz xavfsizligini ta'minlash uchun kuchli parol tanlang.",
+    "new_password_label": "Yangi parol",
+    "password_requirement": "Kamida 8 ta belgidan iborat bo'lishi kerak",
+    "update_password_btn": "Parolni yangilash",
+    "layout": {
+      "welcome_prefix": "Kelajak",
+      "welcome_highlight": "Treydingiga",
+      "welcome_suffix": "Xush Kelibsiz",
+      "feature1_title": "Xalqaro bozorlarga chiqish",
+      "feature1_desc": "Global birjalarda eng tezkor ijro va past spreadlar bilan savdo qiling.",
+      "feature2_title": "Professional yordam",
+      "feature2_desc": "24/7 rejimida ishlaydigan mutaxassislar jamoasi xizmatingizda.",
+      "feature3_title": "Xavfsiz portfel",
+      "feature3_desc": "Bank darajasidagi shifrlash va aktivlaringizning to'liq himoyasi.",
+      "system_status": "System Status: Optimal"
+    }
+  },
+  "Common": {
+    "login": "KIRISH",
+    "register": "RO'YXATDAN O'TISH",
+    "nav": {
+      "home": "Asosiy",
+      "competitions": "Musobaqalar",
+      "rules": "Qoidalar",
+      "prizes": "Yutuqlar",
+      "faq": "FAQ"
+    }
+  },
+  "Landing": {
+    "hero": {
+      "badge": "Global Funding Live",
+      "title_part1": "PROFESSIONAL TREYDERLAR UCHUN",
+      "title_part2": "MUSOBAQA PLATFORMASI",
+      "subtitle": "Trading musobaqasida qatnashing va real $10,000 gacha pul mukofotlarini yutib oling. Eng yaxshi treyderlar qatoriga kiring va o‘z strategiyangizni isbotlang. Musobaqalar haqida quyida tanishingiz va o'zingizga mosini tanlashingiz mumkin.",
+      "cta_primary": "MUSOBAQAGA KIRISH",
+      "stats": {
+        "traders": "Faol Treyderlar",
+        "payouts": "To'langan mablag'lar",
+        "countries": "Mamlakatlar",
+        "rating": "Trustpilot Rating"
+      }
+    },
+    "features": {
+      "title_prefix": "PROFESSIONAL TREYDERLAR",
+      "title_suffix": "HUBI.",
+      "description": "Biz shunchaki platforma emasmiz — biz treyderlar uchun texnologik va moliyaviy tramplinmiz. Bizning missionimiz algoritmik va ma'lumotlarga asoslangan trading madaniyatini rivojlantirishdir.",
+      "item1": "Advanced Terminals",
+      "item2": "Mybox",
+      "item2_desc": "Institutional Spreads"
+    },
+    "strategy": {
+      "badge": "ALGORITMIK JARAYON",
+      "title": "ISHTIROK ETISH STRATEGIYASI",
+      "steps": {
+        "1": {
+          "title": "Ro'yxatdan o'ting",
+          "desc": "Platformada profil yarating va trading profilingizni tasdiqlang. Bir necha daqiqada tayyor."
+        },
+        "2": {
+          "title": "Challenge tanlang",
+          "desc": "Sizning mahoratingizga mos keladigan kapital hajmi va qoidalar to'plamini tanlang."
+        },
+        "3": {
+          "title": "Savdoni boshlang",
+          "desc": "Challenge-ni muvaffaqiyatli yakunlang va real fondlar bilan yirik savdoni boshlang."
+        }
+      }
+    },
+    "competitions": {
+      "title_prefix": "FAOL",
+      "title_suffix": "CHALLENGELAR",
+      "subtitle": "O'z professional darajangizga mos bozor bosqichini tanlang",
+      "btn": "Ro'yxatdan o'tish",
+      "btn_claim": "Sotib olish",
+      "labels": {
+        "reg": "Ro'yxatdan o'tish",
+        "prize": "Mukofot jamg'armasi",
+        "popular": "OMMABOP",
+        "coming_soon": "TEZ ORADA",
+        "currency": "UZS"
+      }
+    },
+    "prizes": {
+      "badge": "SOVRIN JADVALI",
+      "title_prefix": "MUSOBAQA",
+      "title_suffix": "SOVRINLARI",
+      "btn": "MUSOBAQAGA QO'SHILISH",
+      "labels": {
+        "place1": "1-O'RIN BOSH SOVRINI",
+        "place2": "2-O'RIN SOVRINI",
+        "place3": "3-O'RIN SOVRINI",
+        "champion": "CHAMPION",
+        "account": "CHALLENGE HISOBI",
+        "elite_account": "ELITE CHALLENGE HISOBI",
+        "other": "4-20-O'rinlar uchun sovrinlar",
+        "other_desc": "Har bir g'olib uchun $500 kafolatlangan mukofot",
+        "chance": "CHALLENGE IMKONIYATI",
+        "cash_label": "Cash",
+        "reward_label": "Mukofot puli",
+        "account_label": "Hisob"
+      }
+    },
+    "security": {
+      "title_prefix": "ISHONCH VA",
+      "title_suffix": "XAVFSIZLIK",
+      "subtitle": "Bizning ekotizim shaffoflik va xavfsizlikka asoslangan. Har bir treyder bizning qat'iy risk protokollarimiz himoyasi ostida bo'ladi.",
+      "badge_title": "90/10",
+      "badge_desc": "PROFIT SPLIT NISBATI",
+      "items": {
+        "1": {
+          "title": "QAT'IY RISK PROTOKOLLARI",
+          "desc": "Kapitalingizni himoya qilish uchun avtomatlashtirilgan stop-loss tizimlari."
+        },
+        "2": {
+          "title": "TEZKOR PAYOUTLAR",
+          "desc": "Muvaffaqiyatli treyderlar uchun 24 soat ichida daromadni yechib olish imkoniyati."
+        },
+        "3": {
+          "title": "24/7 PROFESSIONAL YORDAM",
+          "desc": "Har qanday texnik yoki moliyaviy masalada bizning jamoamiz yoningizda."
+        }
+      }
+    },
+    "faq": {
+      "title_prefix": "KO'P SO'RALADIGAN",
+      "title_suffix": "SAVOLLAR",
+      "items": [
+        {
+          "q": "QANDAY QILIB MUSOBAQAGA QO'SHILISH MUMKIN?",
+          "a": "Musobaqaga qo'shilish juda oddiy: platformada ro'yxatdan o'tasiz, o'zingizga ma'qul bo'lgan Challenge turini tanlaysiz va ro'yxatdan o'tish to'lovini amalga oshirasiz. Shundan so'ng sizning savdo hisobingiz ma'lumotlari taqdim etiladi."
+        },
+        {
+          "q": "TO'LOVLAR QAYSI USULLAR ORQALI AMALGA OSHIRILADI?",
+          "a": "Biz mahalliy bank kartalari (Uzcard, Humo) hamda xalqaro to'lov tizimlari (Visa, Mastercard) orqali to'lovlarni qabul qilamiz. Payoutlar ham siz xohlagan usulda, 24 soat ichida amalga oshiriladi."
+        },
+        {
+          "q": "BIR VAQTNING O'ZIDA NECHTA CHALLENGE OLISH MUMKIN?",
+          "a": "Har bir treyder o'z mahoratiga qarab bir vaqtning o'zida bir nechta Challenge-da ishtirok etishi mumkin."
+        },
+        {
+          "q": "RISK QOIDALARINI BUZSAM NIMA BO'LADI?",
+          "a": "Risk qoidalari (masalan, kunlik maksimal zarar limitlari) buzilsa, Challenge hisobi avtomatik ravishda to'xtatiladi. Bu bizning kapitalni himoya qilish protokollarimizning bir qismidir. Bunday holatda siz yangi Challenge bilan qaytadan boshlashingiz mumkin."
+        }
+      ]
+    },
+    "support": {
+      "title_prefix": "TEXNIK",
+      "title_suffix": "YORDAM.",
+      "desc": "Sizda platforma yoki jarayon bo'yicha savollaringiz bormi? Mutaxassislarimiz 24/7 rejimida sizga yordam beradi.",
+      "email_label": "Enterprise Email",
+      "phone_label": "Global Support",
+      "telegram": "TELEGRAM SUPPORT",
+      "telegram_desc": "Savollaringiz bormi? Telegram orqali biz bilan bog'laning va tezkor javob oling.",
+      "telegram_link": "@trading_support_bot"
+    },
+    "footer": {
+      "desc": "O'zbekistondagi professional treyderlar uchun birinchi raqamli institutsional trading musobaqalar tashkillashtiruvchi platforma.",
+      "platform": "Platforma",
+      "legal": "Huquqiy",
+      "nav": {
+        "competitions": "Musobaqalar",
+        "prizes": "Yutuqlar",
+        "ratings": "Reytinglar",
+        "rules": "Qoidalar",
+        "privacy": "Maxfiylik siyosati",
+        "terms": "Ommaviy ofera"
+      },
+      "rights": "Barcha huquqlar himoyalangan."
+    }
+  },
+  "Checkout": {
+    "header_title": "Trading Excellence",
+    "secure_payment": "Xavfsiz to'lov",
+    "step_payment_method": "To'lov usuli",
+    "step_review": "Ko'rib chiqish va tasdiqlash",
+    "step_success": "Muvaffaqiyatli",
+    "select_payment_method": "To'lov usulini tanlang",
+    "card_number": "Karta raqami",
+    "card_number_placeholder": "0000 0000 0000 0000",
+    "card_holder": "Karta egasining ismi",
+    "card_holder_placeholder": "JOHN DOE",
+    "expiry_date": "Amal qilish muddati",
+    "expiry_date_placeholder": "OO/YY",
+    "expiry_date_placeholder_visa": "MM/YY",
+    "cvv": "CVV",
+    "cvv_placeholder": "123",
+    "cvv_help": "Kartangiz orqasidagi 3 yoki 4 xonali raqam",
+    "order_summary": "Buyurtma xulosasi",
+    "difficulty_level": "Qiyinchilik darajasi",
+    "challenge_level": "Musobaqa darajasi",
+    "account_10k": "$10,000 Hisob",
+    "price": "Narxi",
+    "platform_fee": "Platforma to'lovi",
+    "total": "Jami",
+    "pay_button": "to'lash",
+    "cancel": "Bekor qilish",
+    "cart": "Savat",
+    "details": "Ma'lumotlar",
+    "confirmation": "Tasdiqlash",
+    "enter_sms_code": "SMS kodini kiriting",
+    "security_message": "Xavfsizlik maqsadida {phone} raqamiga yuborilgan 6 xonali maxfiy kodni kiriting.",
+    "resend_code": "Kodni qayta yuborish",
+    "confirm_and_pay": "Tasdiqlash va to'lash",
+    "success_title": "To'lov muvaffaqiyatli amalga oshirildi!",
+    "success_subtitle": "Sizning {account} challenge hisobingiz yaratildi. Login ma'lumotlari elektron pochtangizga yuborildi.",
+    "account_details": "Hisob Ma'lumotlari",
+    "login_label": "Login",
+    "password_label": "Parol",
+    "server_label": "Server",
+    "start_trading": "Savdoni boshlash",
+    "go_to_dashboard": "Dashboardga o'tish"
+  },
+  "Dashboard": {
+    "nav": {
+      "accounts": "Hisoblar",
+      "payments": "To'lovlar",
+      "competitions": "Musobaqalar",
+      "leaderboard": "Peshqadamlar",
+      "settings": "Sozlamalar"
+    },
+    "sidebar": {
+      "title": "Trading Excellence",
+      "subtitle": "Professional Suite",
+      "start_challenge": "CHALLENGEni BOSHLASH"
+    },
+    "accounts": {
+      "welcome_title": "Xush kelibsiz, Azizbek!",
+      "welcome_subtitle": "Trading sayohatingizni boshlash uchun tayyormisiz?",
+      "free_trial": "Bepul sinov",
+      "free_trial_desc": "Platformani o'rganish uchun xavfsiz muhitda savdoni boshlang. Hech qanday to'lovsiz imkoniyatlaringizni sinab ko'ring.",
+      "start_trial": "Tez kunda",
+      "start_challenge": "Boshlash",
+      "start_challenge_desc": "Professional treyder bo'lish yo'lidagi birinchi qadam. Challenge'ni tanlang va o'z hisobingizni boshqaring.",
+      "choose_challenge": "Challenge boshlash",
+      "quick_links": "TEZKOR HAVOLALAR",
+      "trading_rules": "Savdo qoidalari",
+      "guidelines_limits": "Guidelines & Limits",
+      "help_center": "Yordam markazi",
+      "faq_video": "FAQ & Video Tutorials",
+      "accounts_title": "Hisoblar",
+      "tab_active": "Faol",
+      "tab_inactive": "Faol emas",
+      "tab_breach": "Qoidabuzar",
+      "no_data": "Ma'lumot topilmadi",
+      "no_data_desc": "Sizda hali faol hisoblar yo'q. Birinchi challenge'ni boshlash orqali tradingni boshlang.",
+      "new_account": "Yangi hisob ochish",
+      "details": {
+        "login": "Login",
+        "password": "Password",
+        "platform": "Platforma",
+        "created_at": "Yaratilgan sana",
+        "balance": "Balans",
+        "status": "Status",
+        "copy": "Nusxalash",
+        "copied": "Nusxalandi",
+        "reveal": "Ko'rish"
+      },
+      "rules": {
+        "title": "Savdo qoidalari",
+        "desc": "Professional treyderlar uchun belgilangan standartlar va ko'rsatmalar.",
+        "profit_target": "Foyda maqsadi",
+        "profit_target_desc": "Sizning hisobingiz uchun belgilangan maqsadli foyda miqdori.",
+        "min_days": "Minimal savdo kunlari",
+        "min_days_desc": "Challenge'ni yakunlash uchun kamida 5 kun davomida savdo qilishingiz kerak.",
+        "leverage": "Maksimal kredit yelkasi (Leverage)",
+        "leverage_desc": "Barcha savdo juftliklari uchun 1:100 gacha kredit yelkasi taqdim etiladi.",
+        "trading_style": "Savdo uslubi",
+        "trading_style_desc": "Siz har qanday savdo uslubidan (News trading, EA) foydalanishingiz mumkin.",
+        "payout_time": "To'lov vaqti",
+        "payout_time_desc": "Muvaffaqiyatli treyderlar uchun to'lovlar 24 soat ichida amalga oshiriladi.",
+        "weekend_holding": "Hafta oxiri savdosi",
+        "weekend_holding_desc": "Pozitsiyalarni hafta oxiriga qoldirishga ruxsat beriladi."
+      },
+      "help": {
+        "title": "Yordam markazi",
+        "desc": "Sizda savollar bormi? Bizning jamoamiz sizga 24/7 rejimida yordam berishga tayyor.",
+        "contact_us": "Biz bilan bog'laning",
+        "telegram_title": "Telegram Yordam",
+        "telegram_desc": "Tezkor javob olish uchun bizning botimizga yozing.",
+        "email_title": "Elektron pochta",
+        "phone_title": "Telefon orqali yordam"
+      }
+    },
+    "competitions": {
+      "stats": {
+        "total_participants": "Jami ishtirokchilar",
+        "monthly": "oylik",
+        "avg_profit": "O'rtacha foyda",
+        "pro_level": "Professional daraja",
+        "winners": "G'oliblar soni",
+        "so_far": "Hozirgacha"
+      },
+      "active_title": "Dolzarb musobaqalar",
+      "status": {
+        "active": "Faol",
+        "upcoming": "Kelgusi"
+      },
+      "card1": {
+        "title": "May Musobaqasi 2026",
+        "deadline": "Muddati: 1-may — 31-may"
+      },
+      "card2": {
+        "title": "Yozgi Tezkor Musobaqa",
+        "starts": "Boshlanadi: 5-iyun"
+      },
+      "prize_pool": "Yutuq jamg'armasi",
+      "entry_fee": "Kirish to'lovi",
+      "registered": "Ro'yxatdan o'tganlar",
+      "btn_join": "Hozir qo'shilish",
+      "btn_register": "Ro'yxatdan o'tish",
+      "btn_details": "Batafsil",
+      "prize_breakdown": "Mukofot taqsimoti",
+      "place1": "1-o'rin",
+      "place2": "2-o'rin",
+      "place3": "3-o'rin",
+      "next_competition": "Keyingi yirik musobaqa",
+      "timer": {
+        "days": "Kun",
+        "hours": "Soat",
+        "min": "Min"
+      },
+      "btn_reminder": "Eslatma o'rnatish"
+    },
+    "leaderboard": {
+      "filter": {
+        "current": "Hozirgi musobaqa",
+        "past": "O'tgan musobaqalar",
+        "all_time": "Barcha vaqt"
+      },
+      "sort_label": "Saralash",
+      "my_rank": "Mening o'rnim",
+      "your_rank": "Sizning o'rningiz",
+      "table": {
+        "rank": "O'rin",
+        "trader": "Treyder",
+        "profit": "Foyda %",
+        "balance": "Balans",
+        "trades": "Savdolar",
+        "country": "Davlat"
+      },
+      "view_all": "Barchasini ko'rish",
+      "cta": {
+        "title": "Musobaqa davom etmoqda!",
+        "desc": "O'z mahoratingizni ko'rsating va $10,000 mukofot jamg'armasidan ulushga ega bo'ling.",
+        "btn": "Musobaqaga qo'shilish"
+      },
+      "live_update": "2 daqiqa oldin yangilandi",
+      "rewards": {
+        "title": "Mukofotlar jamg'armasi",
+        "place1": "Birinchi o'rin",
+        "place2": "Ikkinchi o'rin",
+        "place3": "Uchinchi o'rin"
+      },
+      "stats": {
+        "participants": "Ishtirokchilar",
+        "avg_profit": "O'rtacha foyda",
+        "active_traders": "Faol treyderlar",
+        "today": "bugun"
+      },
+      "faq": {
+        "title": "Savol-javoblar",
+        "all": "Barchasi",
+        "q1": "Ranking qanday hisoblanadi?",
+        "a1": "Reyting har bir treyderning umumiy balansi va savdo hajmi asosida real vaqt rejimida hisoblab chiqiladi..."
+      }
+    },
+    "payments": {
+      "total_expenses": "Jami xarajatlar",
+      "vs_last_month": "+12% o'tgan oyga nisbatan",
+      "active_challenges": "Faol challengelar",
+      "next_payment": "Keyingi to'lov: 12 Mart",
+      "success_rate": "Muvaffaqiyat ko'rsatkichi",
+      "status_active": "Faol",
+      "started_date": "Boshlangan sana: 12 Fevral 2026",
+      "challenge_title": "Challenge: $10,000 hisob",
+      "challenge_desc": "Sizning professional trading safaringiz davom etmoqda. O'z mahoratingizni ko'rsating va fondga ega bo'ling.",
+      "price": "Narxi",
+      "status": "Status",
+      "continue_trading": "Savdoni davom ettirish",
+      "quick_buy": "Tezkor sotib olish",
+      "view_all": "Barchasini ko'rish",
+      "account": "Hisob",
+      "lifetime": "umrbod",
+      "buy": "Sotib olish",
+      "coming_soon": "Tez kunda",
+      "history": {
+        "title": "To'lovlar tarixi",
+        "all": "Barchasi",
+        "paid": "To'langan",
+        "rejected": "Rad etildi",
+        "date": "Sana",
+        "amount": "Miqdor",
+        "status": "Holat",
+        "method": "To'lov usuli"
+      },
+      "month": { "jan": "Yan", "feb": "Fev" },
+      "methods": {
+        "title": "To'lov usullari",
+        "secure": "Xavfsiz to'lovlar",
+        "ssl": "SSL shifrlash tizimi",
+        "fast": "Tezkor faollashtirish",
+        "instant": "Bir zumda account beriladi"
+      },
+      "guide": {
+        "title": "Yo'riqnoma",
+        "step1": "Challenge turini tanlang",
+        "step2": "Qulay usulda to'lov qiling",
+        "step3": "Account oling",
+        "step4": "Savdoni boshlang!"
+      },
+      "faq": {
+        "title": "Ko'p beriladigan savollar",
+        "q1": "To'lovdan keyin nima bo'ladi?",
+        "a1": "To'lov tasdiqlangach, tizim avtomatik ravishda sizning shaxsiy kabinetingizga login va parollarni yuboradi.",
+        "q2": "Account qachon beriladi?",
+        "a2": "Odatda account 5-10 daqiqa ichida faollashadi.",
+        "q3": "To'lovni qaytarish bormi?",
+        "a3": "Qoidalarga muvofiq, ba'zi holatlarda qaytarish mumkin."
+      }
+    },
+    "settings": {
+      "title": "Profil Sozlamalari",
+      "subtitle": "Shaxsiy ma'lumotlaringizni va hisob xavfsizligini boshqaring.",
+      "profile": {
+        "title": "Shaxsiy Ma'lumotlar",
+        "full_name": "To'liq Ism",
+        "email": "Email (Tasdiqlangan)",
+        "phone": "Telefon Raqam",
+        "phone_locked": "Telefon raqamni o'zgartirish uchun qo'llab-quvvatlash xizmatiga murojaat qiling"
+      },
+      "security": {
+        "title": "Xavfsizlik",
+        "change_password": "Parolni O'zgartirish",
+        "last_changed": "Oxirgi marta 3 oy oldin yangilangan",
+        "update": "Yangilash",
+        "twofa": "Ikki Faktorli Autentifikatsiya (2FA)",
+        "protected": "Hisobingiz himoyalangan"
+      },
+      "platform": {
+        "title": "Platforma Sozlamalari",
+        "lang_label": "Til / Язык",
+        "lang_desc": "Platformadan o'zingizga qulay tilda foydalanish uchun tilni tanlang.",
+        "interface_lang": "Interfeys tili",
+        "reload_note": "Til o'zgartirilgandan keyin sahifa qayta yuklanadi."
+      }
+    }
+  }
+}
+
